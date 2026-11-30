@@ -1,7 +1,7 @@
 theme = Wez
 
-font-family = CaskaydiaCove Nerd Font
-font-size = 14
+font-family = BerkeleyMono Nerd Font
+font-size = 18
 
 right-click-action = copy-or-paste
 
