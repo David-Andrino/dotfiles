@@ -1,5 +1,14 @@
 {
     // Theme & Appearance
+    "session": {
+        "trust_all_worktrees": true
+    },
+    "telemetry": {
+        "diagnostics": false,
+        "metrics": false,
+        "anthropic_retention": false
+    },
+    "suggest_extensions": false,
     "proxy": "",
     "debugger": {
         "dock": "left",
@@ -37,14 +46,22 @@
         "provider": "copilot",
     },
     "agent_servers": {
-        "claude-acp": {
-            "type": "registry",
-        },
-        "gemini": {
-            "default_model": "auto",
-            "default_mode": "autoEdit",
-            "type": "registry",
-        },
+        "Oh My Pi": {
+            "favorite_config_option_values": {
+                "thinking": [
+                    "auto"
+                ]
+            },
+            "default_config_options": {
+                "thinking": "off"
+            },
+            "type": "custom",
+            "command": "omp",
+            "args": [
+                "--mode",
+                "acp"
+            ]
+        }
     },
     "agent": {
         "profiles": {
@@ -116,30 +133,31 @@
                 "enable_thinking": true,
             },
         ],
-        "default_profile": "write",
+        "default_profile": "autopilot",
         "model_parameters": [],
     },
     "language_models": {
         "openai_compatible": {
             "Strata": {
-                "api_url": "http://192.168.10.244:8080",
+                "api_url": "http://192.168.10.244:8080/v1",
                 "available_models": [
                     {
+                        "display_name": "Qwen 3.8 - Strata",
                         "name": "qwen3.8-flash-next-iq3_xxs",
-                        "max_tokens": 200000,
-                        "max_output_tokens": 32000,
-                        "max_completion_tokens": 128000,
+                        "max_tokens": 131072,
+                        "max_output_tokens": 8192,
+                        "max_completion_tokens": 8192,
                         "capabilities": {
                             "tools": true,
                             "images": false,
-                            "parallel_tool_calls": false,
+                            "parallel_tool_calls": true,
                             "prompt_cache_key": false,
                             "chat_completions": true,
                             "interleaved_reasoning": false,
-                            "max_tokens_parameter": false
-                        }
-                    }
-                ]
+                            "max_tokens_parameter": false,
+                        },
+                    },
+                ],
             },
             "vLLM": {
                 "api_url": "http://192.168.10.244:8000/v1",
@@ -226,6 +244,11 @@
                 },
                 {
                     "paths": [
+                        "/home/andrinod/fit/ia-fit-common"
+                    ]
+                },
+                {
+                    "paths": [
                         "/home/andrinod/interposerProject"
                     ]
                 },
@@ -259,6 +282,11 @@
                     "paths": [
                         "/home/andrinod/fit/fit-integrated"
                     ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/fit216/ia-fit-common"
+                    ]
                 }
             ]
         },
@@ -269,6 +297,36 @@
                 {
                     "paths": [
                         "/home/andrinod"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/VitisHLSTest"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/microtca"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/microtca/damc_fmc2zup_projects"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/nds-tmpe"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/tutorial_baremetal"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/versal/aie4ml"
                     ]
                 },
                 {
@@ -292,6 +350,64 @@
                     ]
                 }
             ]
+        },
+        {
+            "host": "???",
+            "args": [],
+            "projects": []
+        },
+        {
+            "host": "116",
+            "args": [],
+            "projects": [
+                {
+                    "paths": [
+                        "/home/andrinod/fit/fit-common"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/fit/fit-dan"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/fit/fit-ptpd-tcn"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/fit/fit-sdn"
+                    ]
+                }
+            ]
+        },
+        {
+            "host": "fc14",
+            "args": [],
+            "projects": [
+                {
+                    "paths": [
+                        "/mnt/ITER/andrind/fit/fit-ptpd-tcn"
+                    ]
+                }
+            ]
+        },
+        {
+            "host": "101",
+            "args": [],
+            "projects": [
+                {
+                    "paths": [
+                        "/home/andrinod/fit/fit-integrated"
+                    ]
+                },
+                {
+                    "paths": [
+                        "/home/andrinod/fit/fit-integrated-fixTeardown"
+                    ]
+                }
+            ]
         }
     ],
     "which_key": {
@@ -301,12 +417,12 @@
     "theme": {
         "mode": "dark",
         "light": "One Light",
-        "dark": "Catppuccin Mocha",
+        "dark": "Tokyo Night",
     },
     "icon_theme": {
         "mode": "dark",
         "light": "Zed (Default)",
-        "dark": "Zed (Default)",
+        "dark": "Catppuccin Frappé",
     },
     "ui_font_size": 18,
     "buffer_font_size": 18,
@@ -334,9 +450,9 @@
     // Editor behavior
     "vim_mode": true,
     "use_autoclose": true,
-    "ensure_final_newline_on_save": true,
-    "remove_trailing_whitespace_on_save": true,
-    "format_on_save": "on",
+    "ensure_final_newline_on_save": false,
+    "remove_trailing_whitespace_on_save": false,
+    "format_on_save": "off",
     "linked_edits": true,
 
     // Vim
@@ -408,4 +524,6 @@
             },
         },
     },
+
+    "ui_font_fallbacks": ["ZedMono Nerd Font"]
 }
