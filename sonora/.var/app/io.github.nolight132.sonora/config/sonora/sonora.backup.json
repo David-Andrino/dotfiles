@@ -171,6 +171,9 @@
   "keybinds": {
     "song-next": [
       "n"
+    ],
+    "song-previous": [
+      "b"
     ]
   },
   "appearance": {
@@ -193,10 +196,10 @@
     "rounding": "rounded",
     "page_width": "centered",
     "blur": true,
-    "blur_window": true,
+    "blur_window": false,
     "font_size": 16.0,
     "transparent": true,
-    "transparency": 0.5,
+    "transparency": 0.18323755,
     "server_side_decorations": false,
     "window_rounding": "subtle",
     "window_controls": true,
