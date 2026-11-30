@@ -604,3 +604,8 @@ include "dms/cursor.kdl"
 include "dms/outputs.kdl"
 
 include "dms/windowrules.kdl"
+
+debug {
+    // amdgpu (PCI 0000:01:00.0); iGPU i915 is renderD128
+    render-drm-device "/dev/dri/renderD129"
+}

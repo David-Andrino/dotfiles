@@ -1,5 +1,12 @@
 {
   "emojiLauncher": {
-    "enabled": true
+    "enabled": true,
+    "recentEmojis": "☠️,❤️"
+  },
+  "calculator": {
+    "enabled": true,
+    "trigger": "",
+    "noTrigger": true,
+    "calcEngine": "default"
   }
 }

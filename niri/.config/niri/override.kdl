@@ -29,6 +29,22 @@ window-rule {
     opacity 1.0
 }
 window-rule {
+    match app-id="io.github.nolight132.sonora"
+    opacity 1.0
+    background-effect {
+        blur true
+        xray false
+    }
+}
+window-rule {
+    match app-id=r#"^(zoom|us\.zoom\.Zoom)$"#
+    exclude title=r#"^Zoom Workplace - "#
+    exclude title=r#"^Meeting$"#
+
+    open-floating true
+    open-focused false
+}
+window-rule {
     match app-id="com.mitchellh.ghostty"
     background-effect {
         blur true
