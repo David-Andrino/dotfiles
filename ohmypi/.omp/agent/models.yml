@@ -25,4 +25,6 @@ providers:
     models:
       - id: qwen3.8-flash-next-iq3_xxs
         name: qwen3.8-Strata
-        input: [text]
+        input: [text, image]
+        compat:
+          stripImageInput: false

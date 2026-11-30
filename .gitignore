@@ -10,5 +10,6 @@ ohmypi/.omp/*
 ohmypi/.omp/agent/*
 !ohmypi/.omp/agent/*.yml
 !ohmypi/.omp/agent/*.yaml
+!ohmypi/.omp/agent/*.md
 
 
