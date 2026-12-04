@@ -4,6 +4,8 @@ disabledProviders:
 modelRoles:
   default: strata/qwen3.8-flash-next-iq3_xxs
   web: web/searxng
-hideThinkingBlock: false
+hideThinkingBlock: true
 searxng:
   endpoint: http://192.168.10.11:8080
+autolearn:
+  enabled: true
